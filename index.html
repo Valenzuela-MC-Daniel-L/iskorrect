@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IskoRrect – Get Your Grades Right</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#home" class="brand">
+    <span class="logo">&#9670;</span>
+    <span class="brand-text"><strong>Isko<span>Rrect</span></strong><small>Get Your Grades Right</small></span>
+  </a>
+  <button class="menu-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+  <nav class="nav-links">
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#grade" data-nav="grade">Grade Calculator</a>
+    <a href="#gwa" data-nav="gwa">GWA Calculator</a>
+    <a href="#guide" data-nav="guide">Grading Guide</a>
+    <a href="#about" data-nav="about">About Us</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="view">
+  <div class="hero">
+    <div class="hero-text">
+      <span class="eyebrow">Cavite State University</span>
+      <h1>Get Your<br><span class="accent">Grades</span> <span class="leaf">Right</span></h1>
+      <p><strong>IskoRrect</strong> is an academic companion designed for CvSU Carmona students, making grade computation and GWA calculation easier, faster, and more convenient.</p>
+      <a href="#start" class="btn btn-primary">Get Started</a>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,90 C180,0 320,0 480,80 C640,160 780,170 960,90 C1120,10 1280,10 1440,90 L1440,160 L0,160 Z" fill="#05603f"/>
+  </svg>
+</section>
+
+<!-- GET STARTED -->
+<section id="start" class="view start">
+  <h2>Get Started</h2>
+  <p>What would you like to calculate?</p>
+  <p>Choose a tool to help you with your academic needs.</p>
+  <div class="tool-cards">
+    <article class="tool-card">
+      <div class="tool-head"><span class="tool-icon">&#128425;</span><h3>Grade<br>Calculator</h3></div>
+      <p>Calculate your subject grade.</p>
+      <a href="#grade" class="btn btn-primary">Calculate Grade</a>
+    </article>
+    <article class="tool-card">
+      <div class="tool-head"><span class="tool-icon">&#128202;</span><h3>GWA<br>Calculator</h3></div>
+      <p>Calculate your weighted average</p>
+      <a href="#gwa" class="btn btn-primary">Calculate GWA</a>
+    </article>
+  </div>
+</section>
+
+<!-- GRADE CALCULATOR -->
+<section id="grade" class="view calc-page">
+  <div class="calc-title">
+    <h4>GRADE CALCULATOR</h4>
+    <h2>Compute<br>Your Grades</h2>
+  </div>
+  <div class="panel panel-light">
+    <label class="subject-row">Subject Name
+      <input type="text" id="subject-name" placeholder="Enter Subject Name">
+    </label>
+    <div class="units-row">
+      <label>Lecture units <input type="number" id="lec-units" value="2" min="0" step="1"></label>
+      <label>Lab units <input type="number" id="lab-units" value="1" min="0" step="1"></label>
+    </div>
+
+    <div class="tables">
+      <div class="comp-box">
+        <div class="comp-head">Lecture Components</div>
+        <table class="comp-table" id="lecture-table">
+          <thead><tr><th>Component</th><th>Score</th><th>Total</th></tr></thead>
+          <tbody>
+            <tr data-w="20"><td>Midterm Exam</td><td><input type="number" min="0" inputmode="decimal"></td><td><input type="number" min="0" inputmode="decimal"></td></tr>
+            <tr data-w="20"><td>Final Exam</td><td><input type="number" min="0" inputmode="decimal"></td><td><input type="number" min="0" inputmode="decimal"></td></tr>
+            <tr data-w="25" data-pool="1"><td>Outputs</td><td><input type="number" min="0" inputmode="decimal"></td><td><input type="number" min="0" inputmode="decimal"></td></tr>
+            <tr data-w="15"><td>Quizzes; Long Exams</td><td><input type="number" min="0" inputmode="decimal"></td><td><input type="number" min="0" inputmode="decimal"></td></tr>
+            <tr data-w="10"><td>Class Participation</td><td><input type="number" min="0" inputmode="decimal"></td><td><input type="number" min="0" inputmode="decimal"></td></tr>
+            <tr data-w="10"><td>Attendance</td><td><input type="number" min="0" inputmode="decimal"></td><td><input type="number" min="0" inputmode="decimal"></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="comp-box">
+        <div class="comp-head">Laboratory Components</div>
+        <table class="comp-table" id="lab-table">
+          <thead><tr><th>Component</th><th>Score</th><th>Total</th></tr></thead>
+          <tbody>
+            <tr data-w="50" data-pool="1"><td>Laboratory/Exercises/ Activities/Reports</td><td><input type="number" min="0" inputmode="decimal"></td><td><input type="number" min="0" inputmode="decimal"></td></tr>
+            <tr data-w="30"><td>Practical Exam</td><td><input type="number" min="0" inputmode="decimal"></td><td><input type="number" min="0" inputmode="decimal"></td></tr>
+            <tr data-w="20"><td>Attendance/Class Participation</td><td><input type="number" min="0" inputmode="decimal"></td><td><input type="number" min="0" inputmode="decimal"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <button class="btn btn-primary compute" id="compute-grade">&#128425; Compute Grades</button>
+
+    <div class="results">
+      <h5 id="grade-heading">Your Results</h5>
+      <div class="result-row" aria-live="polite">
+        <div class="result-card"><span>Lecture Grade</span><strong id="lec-grade">--</strong><small id="lec-grade-pct"></small></div>
+        <div class="result-card"><span>Laboratory Grade</span><strong id="lab-grade">--</strong><small id="lab-grade-pct"></small></div>
+        <div class="result-card"><span>Final Grade</span><strong id="final-grade">--</strong><small id="final-grade-pct"></small></div>
+        <div class="result-card status" id="status-card"><span>Status</span><strong id="status-text" class="status-text"></strong></div>
+      </div>
+    </div>
+      <div class="results history">
+      <div class="history-head">
+        <h5>Previous Subjects</h5>
+        <button type="button" class="history-clear" id="clear-history" hidden>Clear all</button>
+      </div>
+      <p id="history-empty" class="history-empty">No saved subjects yet. Computed subjects are saved on this device.</p>
+      <ul id="history-list" class="history-list"></ul>
+    </div>
+</div>
+</section>
+
+<!-- GWA CALCULATOR -->
+<section id="gwa" class="view calc-page">
+  <div class="calc-title">
+    <h4>GWA CALCULATOR</h4>
+    <h2>Compute<br>Your GWA</h2>
+  </div>
+  <div class="panel panel-dark">
+    <div class="gwa-head"><span>Subjects</span><span>Grade</span><span>Units</span><span>Action</span></div>
+    <div id="gwa-rows">
+      <div class="gwa-row">
+        <input type="text" aria-label="Subject">
+        <select aria-label="Grade"><option></option><option>1.00</option><option>1.25</option><option>1.50</option><option>1.75</option><option>2.00</option><option>2.25</option><option>2.50</option><option>2.75</option><option>3.00</option><option>4.00</option><option>5.00</option></select>
+        <select aria-label="Units"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+        <button class="remove" aria-label="Remove subject">&times;</button>
+      </div>
+      <div class="gwa-row">
+        <input type="text" aria-label="Subject">
+        <select aria-label="Grade"><option></option><option>1.00</option><option>1.25</option><option>1.50</option><option>1.75</option><option>2.00</option><option>2.25</option><option>2.50</option><option>2.75</option><option>3.00</option><option>4.00</option><option>5.00</option></select>
+        <select aria-label="Units"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+        <button class="remove" aria-label="Remove subject">&times;</button>
+      </div>
+      <div class="gwa-row">
+        <input type="text" aria-label="Subject">
+        <select aria-label="Grade"><option></option><option>1.00</option><option>1.25</option><option>1.50</option><option>1.75</option><option>2.00</option><option>2.25</option><option>2.50</option><option>2.75</option><option>3.00</option><option>4.00</option><option>5.00</option></select>
+        <select aria-label="Units"><option></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+        <button class="remove" aria-label="Remove subject">&times;</button>
+      </div>
+    </div>
+    <div class="gwa-actions">
+      <button class="btn btn-dark" id="add-subject"><b>+</b> Add Subject</button>
+      <button class="btn btn-dark" id="compute-gwa">&#128425; Compute GWA</button>
+    </div>
+    <div class="results results-gwa">
+      <h5>Your Results</h5>
+      <div class="result-row">
+        <div class="result-card wide"><span>GWA</span><strong id="gwa-value">--</strong><small id="gwa-note"></small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GRADING GUIDE -->
+<section id="guide" class="view guide">
+  <div class="guide-title">
+    <h4>GRADING SYSTEM GUIDE</h4>
+    <h2>CVSU Grading System</h2>
+  </div>
+
+  <div class="guide-card equiv">
+    <h3>Grade Equivalency Table</h3>
+    <table class="guide-table">
+      <thead><tr><th>Grades</th><th>Percentage</th></tr></thead>
+      <tbody>
+        <tr><td>1.00</td><td>97.6 - 100</td></tr>
+        <tr><td>1.25</td><td>93.4 - 96.6</td></tr>
+        <tr><td>1.50</td><td>90.1 - 93.3</td></tr>
+        <tr><td>1.75</td><td>86.7 - 90.0</td></tr>
+        <tr><td>2.00</td><td>83.4 - 86.6</td></tr>
+        <tr><td>2.25</td><td>80.1 - 83.3</td></tr>
+        <tr><td>2.50</td><td>76.7 - 80.0</td></tr>
+        <tr><td>2.75</td><td>73.4 - 76.6</td></tr>
+        <tr><td>3.00</td><td>70.0 - 73.3</td></tr>
+        <tr><td>4.00</td><td>50.0 - 69.9</td></tr>
+        <tr><td>5.00</td><td>Below 50</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="guide-card lab">
+    <h3>Laboratory Components</h3>
+    <small>For reference only</small>
+    <table class="guide-table">
+      <thead><tr><th>Percentage</th><th>Component</th></tr></thead>
+      <tbody>
+        <tr><td>50%</td><td>Laboratory Exercises, activities, reports</td></tr>
+        <tr><td>30%</td><td>Practical Exam</td></tr>
+        <tr><td>20%</td><td>Attendance; class participation</td></tr>
+        <tr><td>Total = 100%</td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="guide-card lec">
+    <h3>Lecture Components</h3>
+    <small>For reference only</small>
+    <table class="guide-table">
+      <thead><tr><th>Percentage</th><th>Component</th></tr></thead>
+      <tbody>
+        <tr><td>20%</td><td>Midterm Exam</td></tr>
+        <tr><td>20%</td><td>Final Exam</td></tr>
+        <tr><td>25%</td><td>Outputs (Written/Oral/assignments/etc)</td></tr>
+        <tr><td>15%</td><td>Quizzes; Long Exams</td></tr>
+        <tr><td>10%</td><td>Class Participation</td></tr>
+        <tr><td>10%</td><td>Attendance</td></tr>
+        <tr><td>Total = 100%</td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="view about">
+  <h4>ABOUT US</h4>
+  <h2></h2>
+  <p>IskoRrect helps CvSU students compute subject grades and track their GWA using the university grading system.</p>
+  <p></p>
+  <a href="#start" class="btn btn-primary">Get Started</a>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
