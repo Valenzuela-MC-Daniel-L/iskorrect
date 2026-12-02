@@ -60,6 +60,7 @@ std::vector<double> list(const std::string& s) {
 
 int main() {
     httplib::Server svr;
+	svr.set_default_headers({{"Cache-Control", "no-cache"}});
     svr.set_mount_point("/", ".");
 
     svr.Get("/grade", [](const httplib::Request& req, httplib::Response& res) {
