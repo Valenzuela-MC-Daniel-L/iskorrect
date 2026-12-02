@@ -6,13 +6,13 @@
 <title>IskoRrect – Get Your Grades Right</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
 <header class="navbar">
   <a href="#home" class="brand">
-    <span class="logo">&#9670;</span>
+    <img class="logo" src="cvsu-logo.png" alt="Cavite State University logo">
     <span class="brand-text"><strong>Isko<span>Rrect</span></strong><small>Get Your Grades Right</small></span>
   </a>
   <button class="menu-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
@@ -37,9 +37,6 @@
       <a href="#start" class="btn btn-primary">Get Started</a>
     </div>
   </div>
-  <svg class="wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0,90 C180,0 320,0 480,80 C640,160 780,170 960,90 C1120,10 1280,10 1440,90 L1440,160 L0,160 Z" fill="#05603f"/>
-  </svg>
 </section>
 
 <!-- GET STARTED -->
@@ -49,12 +46,12 @@
   <p>Choose a tool to help you with your academic needs.</p>
   <div class="tool-cards">
     <article class="tool-card">
-      <div class="tool-head"><span class="tool-icon">&#128425;</span><h3>Grade<br>Calculator</h3></div>
+      <div class="tool-head"><span class="tool-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><rect x="8" y="5.5" width="8" height="3.5" rx=".6"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16h.01M12 16h.01M15.5 16h.01M8.5 19h.01M12 19h.01M15.5 19h.01"/></svg></span><h3>Grade<br>Calculator</h3></div>
       <p>Calculate your subject grade.</p>
       <a href="#grade" class="btn btn-primary">Calculate Grade</a>
     </article>
     <article class="tool-card">
-      <div class="tool-head"><span class="tool-icon">&#128202;</span><h3>GWA<br>Calculator</h3></div>
+      <div class="tool-head"><span class="tool-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><rect x="5" y="12" width="3.5" height="7" rx=".5"/><rect x="10.3" y="8" width="3.5" height="11" rx=".5"/><rect x="15.5" y="4" width="3.5" height="15" rx=".5"/></svg></span><h3>GWA<br>Calculator</h3></div>
       <p>Calculate your weighted average</p>
       <a href="#gwa" class="btn btn-primary">Calculate GWA</a>
     </article>
@@ -105,7 +102,7 @@
       </div>
     </div>
 
-    <button class="btn btn-primary compute" id="compute-grade">&#128425; Compute Grades</button>
+    <button class="btn btn-primary compute" id="compute-grade"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><rect x="8" y="5.5" width="8" height="3.5" rx=".6"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16h.01M12 16h.01M15.5 16h.01M8.5 19h.01M12 19h.01M15.5 19h.01"/></svg> Compute Grades</button>
 
     <div class="results">
       <h5 id="grade-heading">Your Results</h5>
@@ -157,7 +154,7 @@
     </div>
     <div class="gwa-actions">
       <button class="btn btn-dark" id="add-subject"><b>+</b> Add Subject</button>
-      <button class="btn btn-dark" id="compute-gwa">&#128425; Compute GWA</button>
+      <button class="btn btn-dark" id="compute-gwa"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><rect x="8" y="5.5" width="8" height="3.5" rx=".6"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16h.01M12 16h.01M15.5 16h.01M8.5 19h.01M12 19h.01M15.5 19h.01"/></svg> Compute GWA</button>
     </div>
     <div class="results results-gwa">
       <h5>Your Results</h5>
@@ -229,51 +226,62 @@
 
 <!-- ABOUT -->
 <section id="about" class="view about">
-  <h4>ABOUT US</h4>
-  <h2></h2>
-  <p>IskoRrect helps CvSU students compute subject grades and track their GWA using the university grading system.</p>
-  <div class="team-grid">
-      <div class="profile-card">
-          <div class="avatar">
-              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg>
-          </div>
-          <h3>Garganta, Ian Cris</h3>
-          <span class="role">Main Progammer</span>
-      </div>
-
-      <div class="profile-card">
-          <div class="avatar">
-              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg>
-          </div>
-          <h3>Ferrer, Ghemea Nicole</h3>
-          <span class="role">Designer</span>
-      </div>
-
-      <div class="profile-card">
-          <div class="avatar">
-              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg>
-          </div>
-          <h3>Davilla, Geneza Galla</h3>
-          <span class="role">Documentation</span>
-      </div>
-
-      <div class="profile-card">
-          <div class="avatar">
-              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg>
-          </div>
-          <h3>Montero, Rhegina Mae</h3>
-          <span class="role">Documentation</span>
-      </div>
-
-      <div class="profile-card">
-          <div class="avatar">
-              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg>
-          </div>
-          <h3>Valenzuela, MC Daniel</h3>
-          <span class="role">Programmer / Tester</span>
-      </div>
+  <div class="about-intro">
+    <h4>ABOUT US</h4>
+    <h2>About IskoRrect</h2>
+    <p>IskoRrect helps CvSU students compute subject grades and track their GWA using the university grading system.</p>
   </div>
-  <p></p>
+
+  <div class="about-features">
+    <div class="feature">
+      <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><rect x="8" y="5.5" width="8" height="3.5" rx=".6"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16h.01M12 16h.01M15.5 16h.01M8.5 19h.01M12 19h.01M15.5 19h.01"/></svg></span>
+      <h3>Grade Calculator</h3>
+      <p>Compute your subject grade from lecture and laboratory scores.</p>
+    </div>
+    <div class="feature">
+      <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><rect x="5" y="12" width="3.5" height="7" rx=".5"/><rect x="10.3" y="8" width="3.5" height="11" rx=".5"/><rect x="15.5" y="4" width="3.5" height="15" rx=".5"/></svg></span>
+      <h3>GWA Calculator</h3>
+      <p>Track your general weighted average across all your subjects.</p>
+    </div>
+    <div class="feature">
+      <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></span>
+      <h3>Grading Guide</h3>
+      <p>Review the CvSU grade equivalency table and component weights.</p>
+    </div>
+  </div>
+
+  <div class="team-head">
+    <h3>Meet the Team</h3>
+    <span></span>
+  </div>
+  <div class="team-grid">
+      <article class="profile-card">
+        <div class="avatar"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg></div>
+        <h3>Garganta, Ian Cris</h3>
+        <span class="role">Main Programmer</span>
+      </article>
+      <article class="profile-card">
+        <div class="avatar"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg></div>
+        <h3>Ferrer, Ghemea Nicole</h3>
+        <span class="role">Designer</span>
+      </article>
+      <article class="profile-card">
+        <div class="avatar"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg></div>
+        <h3>Davilla, Geneza</h3>
+        <span class="role">Documentation</span>
+      </article>
+      <article class="profile-card">
+        <div class="avatar"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg></div>
+        <h3>Montero, Rhegina Mae</h3>
+        <span class="role">Documentation</span>
+      </article>
+      <article class="profile-card">
+        <div class="avatar"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" /></svg></div>
+        <h3>Valenzuela, MC Daniel</h3>
+        <span class="role">Programmer / Tester</span>
+      </article>
+  </div>
+
   <a href="#start" class="btn btn-primary">Get Started</a>
 </section>
 
